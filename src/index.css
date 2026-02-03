@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Warm, nurturing color palette for non-profit */
+    --background: 30 40% 98%;
+    --foreground: 20 25% 20%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 20 25% 20%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 20 25% 20%;
+
+    /* Soft coral/peach primary - warmth and life */
+    --primary: 15 75% 65%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Cream secondary */
+    --secondary: 35 30% 95%;
+    --secondary-foreground: 20 25% 25%;
+
+    /* Pale blue accent - trust and hope */
+    --accent: 200 50% 92%;
+    --accent-foreground: 200 60% 35%;
+
+    --muted: 30 20% 94%;
+    --muted-foreground: 20 15% 45%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 30 20% 88%;
+    --input: 30 20% 88%;
+    --ring: 15 75% 65%;
+
+    --radius: 0.75rem;
+
+    /* Custom tokens */
+    --coral: 15 75% 65%;
+    --coral-light: 15 80% 92%;
+    --peach: 25 80% 90%;
+    --sky: 200 50% 92%;
+    --sky-dark: 200 60% 35%;
+    --cream: 35 30% 97%;
+    --warm-gray: 20 15% 45%;
+
+    /* Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(15 80% 92%) 0%, hsl(200 50% 95%) 100%);
+    --gradient-card: linear-gradient(180deg, hsl(0 0% 100%) 0%, hsl(35 30% 98%) 100%);
+    --gradient-cta: linear-gradient(135deg, hsl(15 75% 65%) 0%, hsl(25 80% 60%) 100%);
+
+    /* Shadows */
+    --shadow-soft: 0 4px 20px -4px hsl(20 25% 20% / 0.08);
+    --shadow-card: 0 8px 30px -8px hsl(20 25% 20% / 0.12);
+    --shadow-button: 0 4px 14px -3px hsl(15 75% 65% / 0.4);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+
+  .gradient-cta {
+    background: var(--gradient-cta);
+  }
+
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+
+  .shadow-button {
+    box-shadow: var(--shadow-button);
+  }
+}

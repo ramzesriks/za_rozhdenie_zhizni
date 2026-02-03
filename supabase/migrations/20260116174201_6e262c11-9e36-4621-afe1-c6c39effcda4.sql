@@ -1,0 +1,2 @@
+-- Комментарий к колонке ip_address для документирования политики хранения данных
+COMMENT ON COLUMN public.contact_messages.ip_address IS 'IP-адрес пользователя. Хранится 90 дней для rate-limiting и защиты от спама. Удаляется автоматически функцией cleanup_old_contact_messages().';
